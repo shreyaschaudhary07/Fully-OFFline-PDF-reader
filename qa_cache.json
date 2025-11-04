@@ -1,0 +1,44 @@
+{
+    "qa_pairs": [
+        {
+            "question": "What is insider trading according to HAL?",
+            "answer": "Insider trading is the act of buying, selling, or dealing in the securities of a company by a person who has access to unpublished price sensitive information (UPSI)."
+        },
+        {
+            "question": "What does UPSI stand for?",
+            "answer": "UPSI stands for Unpublished Price Sensitive Information, which includes financial results, dividends, changes in capital structure, mergers, and other price-sensitive events."
+        },
+        {
+            "question": "Who is considered a Connected Person?",
+            "answer": "A Connected Person is someone who is or has been associated with the company directly or indirectly during the six months prior to a trade and is reasonably expected to have access to UPSI."
+        },
+        {
+            "question": "What is the Trading Window?",
+            "answer": "The Trading Window is the designated time period during which designated persons can trade in HAL securities, subject to not possessing UPSI."
+        },
+        {
+            "question": "When does the Trading Window close?",
+            "answer": "The Trading Window closes when sensitive information like financial results, dividends, mergers, or key management changes is being prepared or discussed."
+        },
+        {
+            "question": "What disclosures must Designated Persons make?",
+            "answer": "Designated Persons must disclose their holdings, immediate relatives' holdings, and trades annually and as required by the compliance officer."
+        },
+        {
+            "question": "Who is a Designated Person?",
+            "answer": "A Designated Person is someone in HAL who has access to UPSI due to their role, such as directors, key management personnel, auditors, or legal advisors."
+        },
+        {
+            "question": "What is pre-clearance of trading?",
+            "answer": "Pre-clearance of trading means getting approval from the Compliance Officer before trading in company securities when the trading window is open."
+        },
+        {
+            "question": "What is the role of the Compliance Officer?",
+            "answer": "The Compliance Officer oversees compliance with insider trading regulations, handles pre-clearance, maintains records, and educates designated persons on policy."
+        },
+        {
+            "question": "What penalties exist for insider trading?",
+            "answer": "Penalties include disciplinary actions by HAL, regulatory fines by SEBI, and criminal proceedings under applicable laws."
+        }
+    ]
+} 
